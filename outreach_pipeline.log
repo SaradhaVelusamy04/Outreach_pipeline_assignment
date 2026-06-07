@@ -1,0 +1,422 @@
+2026-06-06 20:51:40,202 [INFO] [OutreachPipeline] Configuration loaded. MOCK_MODE=True
+2026-06-06 20:51:40,202 [INFO] [OutreachPipeline] Application is running in MOCK (simulation) mode.
+2026-06-06 20:52:18,868 [INFO] [OutreachPipeline.Main] Pipeline started for seed domain: stripe.com
+2026-06-06 20:52:18,868 [INFO] [OutreachPipeline.Apollo] Finding companies similar to domain: stripe.com
+2026-06-06 20:52:18,868 [INFO] [OutreachPipeline.Apollo] Generating mock similar companies (MOCK_MODE = True)
+2026-06-06 20:52:19,162 [INFO] [OutreachPipeline.Apollo] Mock lookalike match found: [{'name': 'Adyen', 'domain': 'adyen.com', 'industry': 'Financial Services', 'employees': 3200}, {'name': 'PayPal', 'domain': 'paypal.com', 'industry': 'Financial Services', 'employees': 29900}, {'name': 'Checkout.com', 'domain': 'checkout.com', 'industry': 'Financial Services', 'employees': 2000}]
+2026-06-06 20:52:19,162 [INFO] [OutreachPipeline.Prospeo] Finding decision-makers for domain: adyen.com
+2026-06-06 20:52:19,162 [INFO] [OutreachPipeline.Prospeo] Generating mock decision-makers (MOCK_MODE = True)
+2026-06-06 20:52:19,162 [INFO] [OutreachPipeline.Prospeo] Mock decision-makers match found: [{'first_name': 'Pieter', 'last_name': 'van der Does', 'title': 'Co-Founder & CEO', 'company_domain': 'adyen.com'}, {'first_name': 'Roelant', 'last_name': 'Prins', 'title': 'Chief Commercial Officer', 'company_domain': 'adyen.com'}]
+2026-06-06 20:52:19,163 [INFO] [OutreachPipeline.Eazyreach] Finding verified email for: Pieter van der Does at adyen.com
+2026-06-06 20:52:19,163 [INFO] [OutreachPipeline.Eazyreach] Generating mock email (MOCK_MODE = True)
+2026-06-06 20:52:19,163 [INFO] [OutreachPipeline.Eazyreach] Mock email generated: {'email': 'pieter.vanderdoes@adyen.com', 'status': 'verified', 'score': 95}
+2026-06-06 20:52:19,163 [INFO] [OutreachPipeline.Eazyreach] Finding verified email for: Roelant Prins at adyen.com
+2026-06-06 20:52:19,163 [INFO] [OutreachPipeline.Eazyreach] Generating mock email (MOCK_MODE = True)
+2026-06-06 20:52:19,163 [INFO] [OutreachPipeline.Eazyreach] Mock email generated: {'email': 'roelant.prins@adyen.com', 'status': 'verified', 'score': 95}
+2026-06-06 20:52:19,163 [INFO] [OutreachPipeline.Prospeo] Finding decision-makers for domain: paypal.com
+2026-06-06 20:52:19,163 [INFO] [OutreachPipeline.Prospeo] Generating mock decision-makers (MOCK_MODE = True)
+2026-06-06 20:52:19,163 [INFO] [OutreachPipeline.Prospeo] Mock decision-makers match found: [{'first_name': 'Alex', 'last_name': 'Chriss', 'title': 'President & CEO', 'company_domain': 'paypal.com'}, {'first_name': 'Susan', 'last_name': 'Smith', 'title': 'VP Enterprise Sales', 'company_domain': 'paypal.com'}]
+2026-06-06 20:52:19,163 [INFO] [OutreachPipeline.Eazyreach] Finding verified email for: Alex Chriss at paypal.com
+2026-06-06 20:52:19,164 [INFO] [OutreachPipeline.Eazyreach] Generating mock email (MOCK_MODE = True)
+2026-06-06 20:52:19,164 [INFO] [OutreachPipeline.Eazyreach] Mock email generated: {'email': 'alex.chriss@paypal.com', 'status': 'verified', 'score': 95}
+2026-06-06 20:52:19,164 [INFO] [OutreachPipeline.Eazyreach] Finding verified email for: Susan Smith at paypal.com
+2026-06-06 20:52:19,164 [INFO] [OutreachPipeline.Eazyreach] Generating mock email (MOCK_MODE = True)
+2026-06-06 20:52:19,164 [INFO] [OutreachPipeline.Eazyreach] Mock email generated: {'email': 'susan.smith@paypal.com', 'status': 'verified', 'score': 95}
+2026-06-06 20:52:19,164 [INFO] [OutreachPipeline.Prospeo] Finding decision-makers for domain: checkout.com
+2026-06-06 20:52:19,164 [INFO] [OutreachPipeline.Prospeo] Generating mock decision-makers (MOCK_MODE = True)
+2026-06-06 20:52:19,164 [INFO] [OutreachPipeline.Prospeo] Mock decision-makers match found: [{'first_name': 'Guillaume', 'last_name': 'Pousaz', 'title': 'Founder & CEO', 'company_domain': 'checkout.com'}, {'first_name': 'Mark', 'last_name': 'Vance', 'title': 'Head of Growth', 'company_domain': 'checkout.com'}]
+2026-06-06 20:52:19,165 [INFO] [OutreachPipeline.Eazyreach] Finding verified email for: Guillaume Pousaz at checkout.com
+2026-06-06 20:52:19,165 [INFO] [OutreachPipeline.Eazyreach] Generating mock email (MOCK_MODE = True)
+2026-06-06 20:52:19,165 [INFO] [OutreachPipeline.Eazyreach] Mock email generated: {'email': 'guillaume.pousaz@checkout.com', 'status': 'verified', 'score': 95}
+2026-06-06 20:52:19,165 [INFO] [OutreachPipeline.Eazyreach] Finding verified email for: Mark Vance at checkout.com
+2026-06-06 20:52:19,165 [INFO] [OutreachPipeline.Eazyreach] Generating mock email (MOCK_MODE = True)
+2026-06-06 20:52:19,165 [INFO] [OutreachPipeline.Eazyreach] Mock email generated: {'email': 'mark.vance@checkout.com', 'status': 'verified', 'score': 95}
+2026-06-06 20:53:09,215 [INFO] [OutreachPipeline.Brevo] Attempting to send email to: Pieter van der Does <pieter.vanderdoes@adyen.com>
+2026-06-06 20:53:09,215 [INFO] [OutreachPipeline.Brevo] Simulating email transmission (MOCK_MODE = True)
+2026-06-06 20:53:09,215 [INFO] [OutreachPipeline.Brevo] Simulated email printed successfully to console.
+2026-06-06 20:53:09,216 [INFO] [OutreachPipeline.Brevo] Attempting to send email to: Alex Chriss <alex.chriss@paypal.com>
+2026-06-06 20:53:09,216 [INFO] [OutreachPipeline.Brevo] Simulating email transmission (MOCK_MODE = True)
+2026-06-06 20:53:09,216 [INFO] [OutreachPipeline.Brevo] Simulated email printed successfully to console.
+2026-06-06 20:53:09,216 [INFO] [OutreachPipeline.Brevo] Attempting to send email to: Mark Vance <mark.vance@checkout.com>
+2026-06-06 20:53:09,216 [INFO] [OutreachPipeline.Brevo] Simulating email transmission (MOCK_MODE = True)
+2026-06-06 20:53:09,216 [INFO] [OutreachPipeline.Brevo] Simulated email printed successfully to console.
+2026-06-06 20:53:09,216 [INFO] [OutreachPipeline.Main] Pipeline execution finished. Sent 3/3 emails.
+2026-06-06 22:31:16,918 [INFO] [OutreachPipeline] Configuration loaded. MOCK_MODE=True
+2026-06-06 22:31:17,035 [INFO] [OutreachPipeline] Application is running in MOCK (simulation) mode.
+2026-06-06 22:31:17,432 [INFO] [OutreachPipeline.Main] Pipeline started for seed domain: stripe.com
+2026-06-06 22:31:17,433 [INFO] [OutreachPipeline.Apollo] Finding companies similar to domain: stripe.com
+2026-06-06 22:31:17,433 [INFO] [OutreachPipeline.Apollo] Generating mock similar companies (MOCK_MODE = True)
+2026-06-06 22:31:17,433 [INFO] [OutreachPipeline.Apollo] Mock lookalike match found: [{'name': 'Adyen', 'domain': 'adyen.com', 'industry': 'Financial Services', 'employees': 3200}, {'name': 'PayPal', 'domain': 'paypal.com', 'industry': 'Financial Services', 'employees': 29900}, {'name': 'Checkout.com', 'domain': 'checkout.com', 'industry': 'Financial Services', 'employees': 2000}]
+2026-06-06 22:31:17,433 [INFO] [OutreachPipeline.Prospeo] Finding decision-makers for domain: adyen.com
+2026-06-06 22:31:17,433 [INFO] [OutreachPipeline.Prospeo] Generating mock decision-makers (MOCK_MODE = True)
+2026-06-06 22:31:17,433 [INFO] [OutreachPipeline.Prospeo] Mock decision-makers match found: [{'first_name': 'Pieter', 'last_name': 'van der Does', 'title': 'Co-Founder & CEO', 'company_domain': 'adyen.com'}, {'first_name': 'Roelant', 'last_name': 'Prins', 'title': 'Chief Commercial Officer', 'company_domain': 'adyen.com'}]
+2026-06-06 22:31:17,433 [INFO] [OutreachPipeline.Eazyreach] Finding verified email for: Pieter van der Does at adyen.com
+2026-06-06 22:31:17,433 [INFO] [OutreachPipeline.Eazyreach] Generating mock email (MOCK_MODE = True)
+2026-06-06 22:31:17,433 [INFO] [OutreachPipeline.Eazyreach] Mock email generated: {'email': 'pieter.vanderdoes@adyen.com', 'status': 'verified', 'score': 95}
+2026-06-06 22:31:17,433 [INFO] [OutreachPipeline.Eazyreach] Finding verified email for: Roelant Prins at adyen.com
+2026-06-06 22:31:17,433 [INFO] [OutreachPipeline.Eazyreach] Generating mock email (MOCK_MODE = True)
+2026-06-06 22:31:17,433 [INFO] [OutreachPipeline.Eazyreach] Mock email generated: {'email': 'roelant.prins@adyen.com', 'status': 'verified', 'score': 95}
+2026-06-06 22:31:17,433 [INFO] [OutreachPipeline.Prospeo] Finding decision-makers for domain: paypal.com
+2026-06-06 22:31:17,433 [INFO] [OutreachPipeline.Prospeo] Generating mock decision-makers (MOCK_MODE = True)
+2026-06-06 22:31:17,550 [INFO] [OutreachPipeline.Prospeo] Mock decision-makers match found: [{'first_name': 'Alex', 'last_name': 'Chriss', 'title': 'President & CEO', 'company_domain': 'paypal.com'}, {'first_name': 'Susan', 'last_name': 'Smith', 'title': 'VP Enterprise Sales', 'company_domain': 'paypal.com'}]
+2026-06-06 22:31:17,550 [INFO] [OutreachPipeline.Eazyreach] Finding verified email for: Alex Chriss at paypal.com
+2026-06-06 22:31:17,550 [INFO] [OutreachPipeline.Eazyreach] Generating mock email (MOCK_MODE = True)
+2026-06-06 22:31:17,550 [INFO] [OutreachPipeline.Eazyreach] Mock email generated: {'email': 'alex.chriss@paypal.com', 'status': 'verified', 'score': 95}
+2026-06-06 22:31:17,550 [INFO] [OutreachPipeline.Eazyreach] Finding verified email for: Susan Smith at paypal.com
+2026-06-06 22:31:17,550 [INFO] [OutreachPipeline.Eazyreach] Generating mock email (MOCK_MODE = True)
+2026-06-06 22:31:17,550 [INFO] [OutreachPipeline.Eazyreach] Mock email generated: {'email': 'susan.smith@paypal.com', 'status': 'verified', 'score': 95}
+2026-06-06 22:31:17,550 [INFO] [OutreachPipeline.Prospeo] Finding decision-makers for domain: checkout.com
+2026-06-06 22:31:17,550 [INFO] [OutreachPipeline.Prospeo] Generating mock decision-makers (MOCK_MODE = True)
+2026-06-06 22:31:17,550 [INFO] [OutreachPipeline.Prospeo] Mock decision-makers match found: [{'first_name': 'Guillaume', 'last_name': 'Pousaz', 'title': 'Founder & CEO', 'company_domain': 'checkout.com'}, {'first_name': 'Mark', 'last_name': 'Vance', 'title': 'Head of Growth', 'company_domain': 'checkout.com'}]
+2026-06-06 22:31:17,550 [INFO] [OutreachPipeline.Eazyreach] Finding verified email for: Guillaume Pousaz at checkout.com
+2026-06-06 22:31:17,550 [INFO] [OutreachPipeline.Eazyreach] Generating mock email (MOCK_MODE = True)
+2026-06-06 22:31:17,551 [INFO] [OutreachPipeline.Eazyreach] Mock email generated: {'email': 'guillaume.pousaz@checkout.com', 'status': 'verified', 'score': 95}
+2026-06-06 22:31:17,551 [INFO] [OutreachPipeline.Eazyreach] Finding verified email for: Mark Vance at checkout.com
+2026-06-06 22:31:17,551 [INFO] [OutreachPipeline.Eazyreach] Generating mock email (MOCK_MODE = True)
+2026-06-06 22:31:17,551 [INFO] [OutreachPipeline.Eazyreach] Mock email generated: {'email': 'mark.vance@checkout.com', 'status': 'verified', 'score': 95}
+2026-06-06 22:31:17,551 [INFO] [OutreachPipeline.Brevo] Attempting to send email to: Pieter van der Does <pieter.vanderdoes@adyen.com>
+2026-06-06 22:31:17,551 [INFO] [OutreachPipeline.Brevo] Simulating email transmission (MOCK_MODE = True)
+2026-06-06 22:31:17,551 [INFO] [OutreachPipeline.Brevo] Simulated email printed successfully to console.
+2026-06-06 22:31:17,551 [INFO] [OutreachPipeline.Brevo] Attempting to send email to: Roelant Prins <roelant.prins@adyen.com>
+2026-06-06 22:31:17,551 [INFO] [OutreachPipeline.Brevo] Simulating email transmission (MOCK_MODE = True)
+2026-06-06 22:31:17,551 [INFO] [OutreachPipeline.Brevo] Simulated email printed successfully to console.
+2026-06-06 22:31:17,551 [INFO] [OutreachPipeline.Brevo] Attempting to send email to: Alex Chriss <alex.chriss@paypal.com>
+2026-06-06 22:31:17,551 [INFO] [OutreachPipeline.Brevo] Simulating email transmission (MOCK_MODE = True)
+2026-06-06 22:31:17,551 [INFO] [OutreachPipeline.Brevo] Simulated email printed successfully to console.
+2026-06-06 22:31:17,551 [INFO] [OutreachPipeline.Brevo] Attempting to send email to: Susan Smith <susan.smith@paypal.com>
+2026-06-06 22:31:17,551 [INFO] [OutreachPipeline.Brevo] Simulating email transmission (MOCK_MODE = True)
+2026-06-06 22:31:17,551 [INFO] [OutreachPipeline.Brevo] Simulated email printed successfully to console.
+2026-06-06 22:31:17,551 [INFO] [OutreachPipeline.Brevo] Attempting to send email to: Guillaume Pousaz <guillaume.pousaz@checkout.com>
+2026-06-06 22:31:17,551 [INFO] [OutreachPipeline.Brevo] Simulating email transmission (MOCK_MODE = True)
+2026-06-06 22:31:17,551 [INFO] [OutreachPipeline.Brevo] Simulated email printed successfully to console.
+2026-06-06 22:31:17,552 [INFO] [OutreachPipeline.Brevo] Attempting to send email to: Mark Vance <mark.vance@checkout.com>
+2026-06-06 22:31:17,552 [INFO] [OutreachPipeline.Brevo] Simulating email transmission (MOCK_MODE = True)
+2026-06-06 22:31:17,552 [INFO] [OutreachPipeline.Brevo] Simulated email printed successfully to console.
+2026-06-06 22:31:17,552 [INFO] [OutreachPipeline.Main] Pipeline execution finished. Sent 6/6 emails.
+2026-06-06 22:47:01,041 [INFO] [OutreachPipeline] Configuration loaded. MOCK_MODE=True
+2026-06-06 22:47:01,052 [INFO] [OutreachPipeline] Application is running in MOCK (simulation) mode.
+2026-06-06 22:47:01,416 [INFO] [OutreachPipeline.Main] Pipeline started for seed domain: stripe.com
+2026-06-06 22:47:01,416 [INFO] [OutreachPipeline.Apollo] Finding companies similar to domain: stripe.com
+2026-06-06 22:47:01,417 [INFO] [OutreachPipeline.Apollo] Generating mock similar companies (MOCK_MODE = True)
+2026-06-06 22:47:01,417 [INFO] [OutreachPipeline.Apollo] Mock lookalike match found: [{'name': 'Adyen', 'domain': 'adyen.com', 'industry': 'Financial Services', 'employees': 3200}, {'name': 'PayPal', 'domain': 'paypal.com', 'industry': 'Financial Services', 'employees': 29900}, {'name': 'Checkout.com', 'domain': 'checkout.com', 'industry': 'Financial Services', 'employees': 2000}]
+2026-06-06 22:47:01,417 [INFO] [OutreachPipeline.Prospeo] Finding decision-makers for domain: adyen.com
+2026-06-06 22:47:01,417 [INFO] [OutreachPipeline.Prospeo] Generating mock decision-makers (MOCK_MODE = True)
+2026-06-06 22:47:01,417 [INFO] [OutreachPipeline.Prospeo] Mock decision-makers match found: [{'first_name': 'Pieter', 'last_name': 'van der Does', 'title': 'Co-Founder & CEO', 'company_domain': 'adyen.com'}, {'first_name': 'Roelant', 'last_name': 'Prins', 'title': 'Chief Commercial Officer', 'company_domain': 'adyen.com'}]
+2026-06-06 22:47:01,417 [INFO] [OutreachPipeline.Eazyreach] Finding verified email for: Pieter van der Does at adyen.com
+2026-06-06 22:47:01,417 [INFO] [OutreachPipeline.Eazyreach] Generating mock email (MOCK_MODE = True)
+2026-06-06 22:47:01,417 [INFO] [OutreachPipeline.Eazyreach] Mock email generated: {'email': 'pieter.vanderdoes@adyen.com', 'status': 'verified', 'score': 95}
+2026-06-06 22:47:01,417 [INFO] [OutreachPipeline.Eazyreach] Finding verified email for: Roelant Prins at adyen.com
+2026-06-06 22:47:01,417 [INFO] [OutreachPipeline.Eazyreach] Generating mock email (MOCK_MODE = True)
+2026-06-06 22:47:01,417 [INFO] [OutreachPipeline.Eazyreach] Mock email generated: {'email': 'roelant.prins@adyen.com', 'status': 'verified', 'score': 95}
+2026-06-06 22:47:01,417 [INFO] [OutreachPipeline.Prospeo] Finding decision-makers for domain: paypal.com
+2026-06-06 22:47:01,417 [INFO] [OutreachPipeline.Prospeo] Generating mock decision-makers (MOCK_MODE = True)
+2026-06-06 22:47:01,417 [INFO] [OutreachPipeline.Prospeo] Mock decision-makers match found: [{'first_name': 'Alex', 'last_name': 'Chriss', 'title': 'President & CEO', 'company_domain': 'paypal.com'}, {'first_name': 'Susan', 'last_name': 'Smith', 'title': 'VP Enterprise Sales', 'company_domain': 'paypal.com'}]
+2026-06-06 22:47:01,417 [INFO] [OutreachPipeline.Eazyreach] Finding verified email for: Alex Chriss at paypal.com
+2026-06-06 22:47:01,417 [INFO] [OutreachPipeline.Eazyreach] Generating mock email (MOCK_MODE = True)
+2026-06-06 22:47:01,417 [INFO] [OutreachPipeline.Eazyreach] Mock email generated: {'email': 'alex.chriss@paypal.com', 'status': 'verified', 'score': 95}
+2026-06-06 22:47:01,417 [INFO] [OutreachPipeline.Eazyreach] Finding verified email for: Susan Smith at paypal.com
+2026-06-06 22:47:01,417 [INFO] [OutreachPipeline.Eazyreach] Generating mock email (MOCK_MODE = True)
+2026-06-06 22:47:01,417 [INFO] [OutreachPipeline.Eazyreach] Mock email generated: {'email': 'susan.smith@paypal.com', 'status': 'verified', 'score': 95}
+2026-06-06 22:47:01,417 [INFO] [OutreachPipeline.Prospeo] Finding decision-makers for domain: checkout.com
+2026-06-06 22:47:01,417 [INFO] [OutreachPipeline.Prospeo] Generating mock decision-makers (MOCK_MODE = True)
+2026-06-06 22:47:01,417 [INFO] [OutreachPipeline.Prospeo] Mock decision-makers match found: [{'first_name': 'Guillaume', 'last_name': 'Pousaz', 'title': 'Founder & CEO', 'company_domain': 'checkout.com'}, {'first_name': 'Mark', 'last_name': 'Vance', 'title': 'Head of Growth', 'company_domain': 'checkout.com'}]
+2026-06-06 22:47:01,418 [INFO] [OutreachPipeline.Eazyreach] Finding verified email for: Guillaume Pousaz at checkout.com
+2026-06-06 22:47:01,418 [INFO] [OutreachPipeline.Eazyreach] Generating mock email (MOCK_MODE = True)
+2026-06-06 22:47:01,418 [INFO] [OutreachPipeline.Eazyreach] Mock email generated: {'email': 'guillaume.pousaz@checkout.com', 'status': 'verified', 'score': 95}
+2026-06-06 22:47:01,418 [INFO] [OutreachPipeline.Eazyreach] Finding verified email for: Mark Vance at checkout.com
+2026-06-06 22:47:01,418 [INFO] [OutreachPipeline.Eazyreach] Generating mock email (MOCK_MODE = True)
+2026-06-06 22:47:01,418 [INFO] [OutreachPipeline.Eazyreach] Mock email generated: {'email': 'mark.vance@checkout.com', 'status': 'verified', 'score': 95}
+2026-06-06 22:47:01,418 [INFO] [OutreachPipeline.Brevo] Attempting to send email to: Pieter van der Does <pieter.vanderdoes@adyen.com>
+2026-06-06 22:47:01,418 [INFO] [OutreachPipeline.Brevo] Simulating email transmission (MOCK_MODE = True)
+2026-06-06 22:47:01,418 [INFO] [OutreachPipeline.Brevo] Simulated email printed successfully to console.
+2026-06-06 22:47:01,418 [INFO] [OutreachPipeline.Brevo] Attempting to send email to: Roelant Prins <roelant.prins@adyen.com>
+2026-06-06 22:47:01,418 [INFO] [OutreachPipeline.Brevo] Simulating email transmission (MOCK_MODE = True)
+2026-06-06 22:47:01,418 [INFO] [OutreachPipeline.Brevo] Simulated email printed successfully to console.
+2026-06-06 22:47:01,418 [INFO] [OutreachPipeline.Brevo] Attempting to send email to: Alex Chriss <alex.chriss@paypal.com>
+2026-06-06 22:47:01,418 [INFO] [OutreachPipeline.Brevo] Simulating email transmission (MOCK_MODE = True)
+2026-06-06 22:47:01,418 [INFO] [OutreachPipeline.Brevo] Simulated email printed successfully to console.
+2026-06-06 22:47:01,418 [INFO] [OutreachPipeline.Brevo] Attempting to send email to: Susan Smith <susan.smith@paypal.com>
+2026-06-06 22:47:01,418 [INFO] [OutreachPipeline.Brevo] Simulating email transmission (MOCK_MODE = True)
+2026-06-06 22:47:01,418 [INFO] [OutreachPipeline.Brevo] Simulated email printed successfully to console.
+2026-06-06 22:47:01,418 [INFO] [OutreachPipeline.Brevo] Attempting to send email to: Guillaume Pousaz <guillaume.pousaz@checkout.com>
+2026-06-06 22:47:01,418 [INFO] [OutreachPipeline.Brevo] Simulating email transmission (MOCK_MODE = True)
+2026-06-06 22:47:01,418 [INFO] [OutreachPipeline.Brevo] Simulated email printed successfully to console.
+2026-06-06 22:47:01,418 [INFO] [OutreachPipeline.Brevo] Attempting to send email to: Mark Vance <mark.vance@checkout.com>
+2026-06-06 22:47:01,418 [INFO] [OutreachPipeline.Brevo] Simulating email transmission (MOCK_MODE = True)
+2026-06-06 22:47:01,418 [INFO] [OutreachPipeline.Brevo] Simulated email printed successfully to console.
+2026-06-06 22:47:01,418 [INFO] [OutreachPipeline.Main] Pipeline execution finished. Sent 6/6 emails.
+2026-06-06 22:51:24,321 [INFO] [OutreachPipeline] Configuration loaded. MOCK_MODE=True
+2026-06-06 22:51:24,321 [INFO] [OutreachPipeline] Application is running in MOCK (simulation) mode.
+2026-06-06 22:51:51,525 [INFO] [OutreachPipeline.Main] Pipeline started for seed domain: zoho.com
+2026-06-06 22:51:51,525 [INFO] [OutreachPipeline.Apollo] Finding companies similar to domain: zoho.com
+2026-06-06 22:51:51,525 [INFO] [OutreachPipeline.Apollo] Generating mock similar companies (MOCK_MODE = True)
+2026-06-06 22:51:51,525 [INFO] [OutreachPipeline.Apollo] Dynamic mock lookalikes generated: [{'name': 'Zoho Competitor Ltd', 'domain': 'zoho-comp.com', 'industry': 'Technology', 'employees': 120}, {'name': 'Zoho Global', 'domain': 'global-zoho.com', 'industry': 'Technology', 'employees': 450}, {'name': 'Zoho Solutions', 'domain': 'zohosolutions.com', 'industry': 'Technology', 'employees': 85}]
+2026-06-06 22:51:51,838 [INFO] [OutreachPipeline.Prospeo] Finding decision-makers for domain: zoho-comp.com
+2026-06-06 22:51:51,838 [INFO] [OutreachPipeline.Prospeo] Generating mock decision-makers (MOCK_MODE = True)
+2026-06-06 22:51:51,839 [INFO] [OutreachPipeline.Prospeo] Dynamic mock decision-makers generated: [{'first_name': 'Robert', 'last_name': 'Taylor', 'title': 'Head of Growth', 'company_domain': 'zoho-comp.com'}, {'first_name': 'James', 'last_name': 'Jackson', 'title': 'Founder & CEO', 'company_domain': 'zoho-comp.com'}]
+2026-06-06 22:51:51,839 [INFO] [OutreachPipeline.Eazyreach] Finding verified email for: Robert Taylor at zoho-comp.com
+2026-06-06 22:51:51,839 [INFO] [OutreachPipeline.Eazyreach] Generating mock email (MOCK_MODE = True)
+2026-06-06 22:51:51,839 [INFO] [OutreachPipeline.Eazyreach] Mock email generated: {'email': 'robert.taylor@zoho-comp.com', 'status': 'verified', 'score': 95}
+2026-06-06 22:51:51,839 [INFO] [OutreachPipeline.Eazyreach] Finding verified email for: James Jackson at zoho-comp.com
+2026-06-06 22:51:51,840 [INFO] [OutreachPipeline.Eazyreach] Generating mock email (MOCK_MODE = True)
+2026-06-06 22:51:51,840 [INFO] [OutreachPipeline.Eazyreach] Mock email generated: {'email': 'james.jackson@zoho-comp.com', 'status': 'verified', 'score': 95}
+2026-06-06 22:51:51,840 [INFO] [OutreachPipeline.Prospeo] Finding decision-makers for domain: global-zoho.com
+2026-06-06 22:51:51,840 [INFO] [OutreachPipeline.Prospeo] Generating mock decision-makers (MOCK_MODE = True)
+2026-06-06 22:51:51,840 [INFO] [OutreachPipeline.Prospeo] Dynamic mock decision-makers generated: [{'first_name': 'Robert', 'last_name': 'Wilson', 'title': 'Founder & CEO', 'company_domain': 'global-zoho.com'}]
+2026-06-06 22:51:51,841 [INFO] [OutreachPipeline.Eazyreach] Finding verified email for: Robert Wilson at global-zoho.com
+2026-06-06 22:51:51,841 [INFO] [OutreachPipeline.Eazyreach] Generating mock email (MOCK_MODE = True)
+2026-06-06 22:51:51,841 [INFO] [OutreachPipeline.Eazyreach] Mock email generated: {'email': 'robert.wilson@global-zoho.com', 'status': 'verified', 'score': 95}
+2026-06-06 22:51:51,841 [INFO] [OutreachPipeline.Prospeo] Finding decision-makers for domain: zohosolutions.com
+2026-06-06 22:51:51,841 [INFO] [OutreachPipeline.Prospeo] Generating mock decision-makers (MOCK_MODE = True)
+2026-06-06 22:51:51,841 [INFO] [OutreachPipeline.Prospeo] Dynamic mock decision-makers generated: [{'first_name': 'David', 'last_name': 'Anderson', 'title': 'CTO', 'company_domain': 'zohosolutions.com'}, {'first_name': 'Robert', 'last_name': 'Thomas', 'title': 'VP of Business Development', 'company_domain': 'zohosolutions.com'}]
+2026-06-06 22:51:51,841 [INFO] [OutreachPipeline.Eazyreach] Finding verified email for: David Anderson at zohosolutions.com
+2026-06-06 22:51:51,842 [INFO] [OutreachPipeline.Eazyreach] Generating mock email (MOCK_MODE = True)
+2026-06-06 22:51:51,843 [INFO] [OutreachPipeline.Eazyreach] Mock email generated: {'email': 'david.anderson@zohosolutions.com', 'status': 'verified', 'score': 95}
+2026-06-06 22:51:51,843 [INFO] [OutreachPipeline.Eazyreach] Finding verified email for: Robert Thomas at zohosolutions.com
+2026-06-06 22:51:51,844 [INFO] [OutreachPipeline.Eazyreach] Generating mock email (MOCK_MODE = True)
+2026-06-06 22:51:51,844 [INFO] [OutreachPipeline.Eazyreach] Mock email generated: {'email': 'robert.thomas@zohosolutions.com', 'status': 'verified', 'score': 95}
+2026-06-06 22:52:23,141 [INFO] [OutreachPipeline.Main] Pipeline outreach run canceled by user.
+2026-06-06 22:56:34,354 [INFO] [OutreachPipeline] Configuration loaded. MOCK_MODE=True
+2026-06-06 22:56:34,363 [INFO] [OutreachPipeline] Application is running in MOCK (simulation) mode.
+2026-06-06 22:56:43,343 [INFO] [OutreachPipeline.Main] Pipeline started for seed domain: google.com
+2026-06-06 22:56:43,344 [INFO] [OutreachPipeline.Apollo] Finding companies similar to domain: google.com
+2026-06-06 22:56:43,344 [INFO] [OutreachPipeline.Apollo] Generating mock similar companies (MOCK_MODE = True)
+2026-06-06 22:56:43,344 [INFO] [OutreachPipeline.Apollo] Dynamic mock lookalikes generated: [{'name': 'Google Competitor Ltd', 'domain': 'google-comp.com', 'industry': 'Technology', 'employees': 120}, {'name': 'Google Global', 'domain': 'global-google.com', 'industry': 'Technology', 'employees': 450}, {'name': 'Google Solutions', 'domain': 'googlesolutions.com', 'industry': 'Technology', 'employees': 85}]
+2026-06-06 22:56:43,345 [INFO] [OutreachPipeline.Prospeo] Finding decision-makers for domain: google-comp.com
+2026-06-06 22:56:43,345 [INFO] [OutreachPipeline.Prospeo] Generating mock decision-makers (MOCK_MODE = True)
+2026-06-06 22:56:43,345 [INFO] [OutreachPipeline.Prospeo] Dynamic mock decision-makers generated: [{'first_name': 'Karen', 'last_name': 'Garcia', 'title': 'Head of Growth', 'company_domain': 'google-comp.com'}]
+2026-06-06 22:56:43,345 [INFO] [OutreachPipeline.Eazyreach] Finding verified email for: Karen Garcia at google-comp.com
+2026-06-06 22:56:43,345 [INFO] [OutreachPipeline.Eazyreach] Generating mock email (MOCK_MODE = True)
+2026-06-06 22:56:43,345 [INFO] [OutreachPipeline.Eazyreach] Mock email generated: {'email': 'karen.garcia@google-comp.com', 'status': 'verified', 'score': 95}
+2026-06-06 22:56:43,346 [INFO] [OutreachPipeline.Prospeo] Finding decision-makers for domain: global-google.com
+2026-06-06 22:56:43,346 [INFO] [OutreachPipeline.Prospeo] Generating mock decision-makers (MOCK_MODE = True)
+2026-06-06 22:56:43,346 [INFO] [OutreachPipeline.Prospeo] Dynamic mock decision-makers generated: [{'first_name': 'Karen', 'last_name': 'Miller', 'title': 'Founder & CEO', 'company_domain': 'global-google.com'}, {'first_name': 'Linda', 'last_name': 'Wilson', 'title': 'CTO', 'company_domain': 'global-google.com'}]
+2026-06-06 22:56:43,346 [INFO] [OutreachPipeline.Eazyreach] Finding verified email for: Karen Miller at global-google.com
+2026-06-06 22:56:43,346 [INFO] [OutreachPipeline.Eazyreach] Generating mock email (MOCK_MODE = True)
+2026-06-06 22:56:43,346 [INFO] [OutreachPipeline.Eazyreach] Mock email generated: {'email': 'karen.miller@global-google.com', 'status': 'verified', 'score': 95}
+2026-06-06 22:56:43,346 [INFO] [OutreachPipeline.Eazyreach] Finding verified email for: Linda Wilson at global-google.com
+2026-06-06 22:56:43,346 [INFO] [OutreachPipeline.Eazyreach] Generating mock email (MOCK_MODE = True)
+2026-06-06 22:56:43,347 [INFO] [OutreachPipeline.Eazyreach] Mock email generated: {'email': 'linda.wilson@global-google.com', 'status': 'verified', 'score': 95}
+2026-06-06 22:56:43,347 [INFO] [OutreachPipeline.Prospeo] Finding decision-makers for domain: googlesolutions.com
+2026-06-06 22:56:43,347 [INFO] [OutreachPipeline.Prospeo] Generating mock decision-makers (MOCK_MODE = True)
+2026-06-06 22:56:43,347 [INFO] [OutreachPipeline.Prospeo] Dynamic mock decision-makers generated: [{'first_name': 'David', 'last_name': 'Moore', 'title': 'VP of Sales', 'company_domain': 'googlesolutions.com'}]
+2026-06-06 22:56:43,347 [INFO] [OutreachPipeline.Eazyreach] Finding verified email for: David Moore at googlesolutions.com
+2026-06-06 22:56:43,347 [INFO] [OutreachPipeline.Eazyreach] Generating mock email (MOCK_MODE = True)
+2026-06-06 22:56:43,347 [INFO] [OutreachPipeline.Eazyreach] Mock email generated: {'email': 'david.moore@googlesolutions.com', 'status': 'verified', 'score': 95}
+2026-06-06 22:57:59,787 [INFO] [OutreachPipeline.Brevo] Attempting to send email to: David Moore <david.moore@googlesolutions.com>
+2026-06-06 22:57:59,788 [INFO] [OutreachPipeline.Brevo] Simulating email transmission (MOCK_MODE = True)
+2026-06-06 22:57:59,789 [INFO] [OutreachPipeline.Brevo] Simulated email printed successfully to console.
+2026-06-06 22:57:59,790 [INFO] [OutreachPipeline.Main] Pipeline execution finished. Sent 1/1 emails.
+2026-06-06 23:26:50,597 [INFO] [OutreachPipeline] Configuration loaded. MOCK_MODE=True
+2026-06-06 23:26:50,608 [INFO] [OutreachPipeline] Application is running in MOCK (simulation) mode.
+2026-06-06 23:27:01,765 [INFO] [OutreachPipeline] Configuration loaded. MOCK_MODE=True
+2026-06-06 23:27:01,765 [INFO] [OutreachPipeline] Application is running in MOCK (simulation) mode.
+2026-06-06 23:27:20,880 [INFO] [OutreachPipeline] Configuration loaded. MOCK_MODE=True
+2026-06-06 23:27:20,880 [INFO] [OutreachPipeline] Application is running in MOCK (simulation) mode.
+2026-06-06 23:27:47,579 [INFO] [OutreachPipeline] Configuration loaded. MOCK_MODE=True
+2026-06-06 23:27:47,579 [INFO] [OutreachPipeline] Application is running in MOCK (simulation) mode.
+2026-06-06 23:28:10,954 [INFO] [OutreachPipeline] Configuration loaded. MOCK_MODE=True
+2026-06-06 23:28:10,954 [INFO] [OutreachPipeline] Application is running in MOCK (simulation) mode.
+2026-06-06 23:29:10,649 [INFO] [OutreachPipeline.Main] Pipeline outreach run canceled by user.
+2026-06-06 23:29:21,789 [INFO] [OutreachPipeline] Configuration loaded. MOCK_MODE=True
+2026-06-06 23:29:21,789 [INFO] [OutreachPipeline] Application is running in MOCK (simulation) mode.
+2026-06-06 23:29:41,785 [INFO] [OutreachPipeline] Configuration loaded. MOCK_MODE=True
+2026-06-06 23:29:41,785 [INFO] [OutreachPipeline] Application is running in MOCK (simulation) mode.
+2026-06-06 23:33:29,038 [INFO] [OutreachPipeline] Configuration loaded. MOCK_MODE=True
+2026-06-06 23:33:29,051 [INFO] [OutreachPipeline] Application is running in MOCK (simulation) mode.
+2026-06-06 23:33:39,910 [INFO] [OutreachPipeline] Configuration loaded. MOCK_MODE=True
+2026-06-06 23:33:39,910 [INFO] [OutreachPipeline] Application is running in MOCK (simulation) mode.
+2026-06-06 23:34:14,795 [INFO] [OutreachPipeline] Configuration loaded. MOCK_MODE=True
+2026-06-06 23:34:14,795 [INFO] [OutreachPipeline] Application is running in MOCK (simulation) mode.
+2026-06-06 23:34:48,702 [INFO] [OutreachPipeline.Main] Pipeline started for seed domain: hcl.com
+2026-06-06 23:34:48,702 [INFO] [OutreachPipeline.Apollo] Finding companies similar to domain: hcl.com
+2026-06-06 23:34:48,702 [INFO] [OutreachPipeline.Apollo] Generating mock similar companies (MOCK_MODE = True)
+2026-06-06 23:34:48,703 [INFO] [OutreachPipeline.Apollo] Dynamic mock lookalikes generated: [{'name': 'Hcl Competitor Ltd', 'domain': 'hcl-comp.com', 'industry': 'Technology', 'employees': 120}, {'name': 'Hcl Global', 'domain': 'global-hcl.com', 'industry': 'Technology', 'employees': 450}, {'name': 'Hcl Solutions', 'domain': 'hclsolutions.com', 'industry': 'Technology', 'employees': 85}]
+2026-06-06 23:34:48,703 [INFO] [OutreachPipeline.Prospeo] Finding decision-makers for domain: hcl-comp.com
+2026-06-06 23:34:48,703 [INFO] [OutreachPipeline.Prospeo] Generating mock decision-makers (MOCK_MODE = True)
+2026-06-06 23:34:48,703 [INFO] [OutreachPipeline.Prospeo] Dynamic mock decision-makers generated: [{'first_name': 'Karen', 'last_name': 'Moore', 'title': 'Head of Growth', 'company_domain': 'hcl-comp.com'}]
+2026-06-06 23:34:48,704 [INFO] [OutreachPipeline.Eazyreach] Finding verified email for: Karen Moore at hcl-comp.com
+2026-06-06 23:34:48,704 [INFO] [OutreachPipeline.Eazyreach] Generating mock email (MOCK_MODE = True)
+2026-06-06 23:34:48,704 [INFO] [OutreachPipeline.Eazyreach] Mock email generated: {'email': 'karen.moore@hcl-comp.com', 'status': 'verified', 'score': 95}
+2026-06-06 23:34:48,704 [INFO] [OutreachPipeline.Prospeo] Finding decision-makers for domain: global-hcl.com
+2026-06-06 23:34:48,704 [INFO] [OutreachPipeline.Prospeo] Generating mock decision-makers (MOCK_MODE = True)
+2026-06-06 23:34:48,704 [INFO] [OutreachPipeline.Prospeo] Dynamic mock decision-makers generated: [{'first_name': 'David', 'last_name': 'Wilson', 'title': 'CTO', 'company_domain': 'global-hcl.com'}]
+2026-06-06 23:34:48,704 [INFO] [OutreachPipeline.Eazyreach] Finding verified email for: David Wilson at global-hcl.com
+2026-06-06 23:34:48,704 [INFO] [OutreachPipeline.Eazyreach] Generating mock email (MOCK_MODE = True)
+2026-06-06 23:34:48,704 [INFO] [OutreachPipeline.Eazyreach] Mock email generated: {'email': 'david.wilson@global-hcl.com', 'status': 'verified', 'score': 95}
+2026-06-06 23:34:48,705 [INFO] [OutreachPipeline.Prospeo] Finding decision-makers for domain: hclsolutions.com
+2026-06-06 23:34:49,042 [INFO] [OutreachPipeline.Prospeo] Generating mock decision-makers (MOCK_MODE = True)
+2026-06-06 23:34:49,043 [INFO] [OutreachPipeline.Prospeo] Dynamic mock decision-makers generated: [{'first_name': 'Michael', 'last_name': 'Garcia', 'title': 'VP of Sales', 'company_domain': 'hclsolutions.com'}]
+2026-06-06 23:34:49,043 [INFO] [OutreachPipeline.Eazyreach] Finding verified email for: Michael Garcia at hclsolutions.com
+2026-06-06 23:34:49,043 [INFO] [OutreachPipeline.Eazyreach] Generating mock email (MOCK_MODE = True)
+2026-06-06 23:34:49,043 [INFO] [OutreachPipeline.Eazyreach] Mock email generated: {'email': 'michael.garcia@hclsolutions.com', 'status': 'verified', 'score': 95}
+2026-06-06 23:36:31,126 [INFO] [OutreachPipeline.Brevo] Attempting to send email to: Karen Moore <karen.moore@hcl-comp.com>
+2026-06-06 23:36:32,908 [INFO] [OutreachPipeline.Brevo] Simulating email transmission (MOCK_MODE = True)
+2026-06-06 23:36:32,916 [INFO] [OutreachPipeline.Brevo] Simulated email printed successfully to console.
+2026-06-06 23:36:32,916 [INFO] [OutreachPipeline.Brevo] Attempting to send email to: David Wilson <david.wilson@global-hcl.com>
+2026-06-06 23:36:32,916 [INFO] [OutreachPipeline.Brevo] Simulating email transmission (MOCK_MODE = True)
+2026-06-06 23:36:32,917 [INFO] [OutreachPipeline.Brevo] Simulated email printed successfully to console.
+2026-06-06 23:36:32,917 [INFO] [OutreachPipeline.Brevo] Attempting to send email to: Michael Garcia <michael.garcia@hclsolutions.com>
+2026-06-06 23:36:32,917 [INFO] [OutreachPipeline.Brevo] Simulating email transmission (MOCK_MODE = True)
+2026-06-06 23:36:32,918 [INFO] [OutreachPipeline.Brevo] Simulated email printed successfully to console.
+2026-06-06 23:36:32,918 [INFO] [OutreachPipeline.Main] Pipeline execution finished. Sent 3/3 emails.
+2026-06-06 23:45:54,853 [INFO] [OutreachPipeline] Configuration loaded. MOCK_MODE=True
+2026-06-06 23:45:54,853 [INFO] [OutreachPipeline] Application is running in MOCK (simulation) mode.
+2026-06-06 23:46:03,986 [INFO] [OutreachPipeline.Main] Pipeline started for seed domain: zoho.com
+2026-06-06 23:46:03,986 [INFO] [OutreachPipeline.Apollo] Finding companies similar to domain: zoho.com
+2026-06-06 23:46:03,986 [INFO] [OutreachPipeline.Apollo] Generating mock similar companies (MOCK_MODE = True)
+2026-06-06 23:46:03,986 [INFO] [OutreachPipeline.Apollo] Dynamic mock lookalikes generated: [{'name': 'Zoho Competitor Ltd', 'domain': 'zoho-comp.com', 'industry': 'Technology', 'employees': 120}, {'name': 'Zoho Global', 'domain': 'global-zoho.com', 'industry': 'Technology', 'employees': 450}, {'name': 'Zoho Solutions', 'domain': 'zohosolutions.com', 'industry': 'Technology', 'employees': 85}]
+2026-06-06 23:46:03,987 [INFO] [OutreachPipeline.Prospeo] Finding decision-makers for domain: zoho-comp.com
+2026-06-06 23:46:03,987 [INFO] [OutreachPipeline.Prospeo] Generating mock decision-makers (MOCK_MODE = True)
+2026-06-06 23:46:03,987 [INFO] [OutreachPipeline.Prospeo] Dynamic mock decision-makers generated: [{'first_name': 'Linda', 'last_name': 'Garcia', 'title': 'VP of Business Development', 'company_domain': 'zoho-comp.com'}]
+2026-06-06 23:46:03,987 [INFO] [OutreachPipeline.Eazyreach] Finding verified email for: Linda Garcia at zoho-comp.com
+2026-06-06 23:46:03,987 [INFO] [OutreachPipeline.Eazyreach] Generating mock email (MOCK_MODE = True)
+2026-06-06 23:46:03,987 [INFO] [OutreachPipeline.Eazyreach] Mock email generated: {'email': 'linda.garcia@zoho-comp.com', 'status': 'verified', 'score': 95}
+2026-06-06 23:46:03,987 [INFO] [OutreachPipeline.Prospeo] Finding decision-makers for domain: global-zoho.com
+2026-06-06 23:46:03,987 [INFO] [OutreachPipeline.Prospeo] Generating mock decision-makers (MOCK_MODE = True)
+2026-06-06 23:46:03,987 [INFO] [OutreachPipeline.Prospeo] Dynamic mock decision-makers generated: [{'first_name': 'Robert', 'last_name': 'Taylor', 'title': 'Founder & CEO', 'company_domain': 'global-zoho.com'}, {'first_name': 'Sarah', 'last_name': 'Garcia', 'title': 'VP of Business Development', 'company_domain': 'global-zoho.com'}]
+2026-06-06 23:46:04,088 [INFO] [OutreachPipeline.Eazyreach] Finding verified email for: Robert Taylor at global-zoho.com
+2026-06-06 23:46:04,088 [INFO] [OutreachPipeline.Eazyreach] Generating mock email (MOCK_MODE = True)
+2026-06-06 23:46:04,089 [INFO] [OutreachPipeline.Eazyreach] Mock email generated: {'email': 'robert.taylor@global-zoho.com', 'status': 'verified', 'score': 95}
+2026-06-06 23:46:04,089 [INFO] [OutreachPipeline.Eazyreach] Finding verified email for: Sarah Garcia at global-zoho.com
+2026-06-06 23:46:04,089 [INFO] [OutreachPipeline.Eazyreach] Generating mock email (MOCK_MODE = True)
+2026-06-06 23:46:04,089 [INFO] [OutreachPipeline.Eazyreach] Mock email generated: {'email': 'sarah.garcia@global-zoho.com', 'status': 'verified', 'score': 95}
+2026-06-06 23:46:04,089 [INFO] [OutreachPipeline.Prospeo] Finding decision-makers for domain: zohosolutions.com
+2026-06-06 23:46:04,090 [INFO] [OutreachPipeline.Prospeo] Generating mock decision-makers (MOCK_MODE = True)
+2026-06-06 23:46:04,090 [INFO] [OutreachPipeline.Prospeo] Dynamic mock decision-makers generated: [{'first_name': 'Emily', 'last_name': 'Wilson', 'title': 'VP of Sales', 'company_domain': 'zohosolutions.com'}, {'first_name': 'Karen', 'last_name': 'Miller', 'title': 'Head of Growth', 'company_domain': 'zohosolutions.com'}]
+2026-06-06 23:46:04,090 [INFO] [OutreachPipeline.Eazyreach] Finding verified email for: Emily Wilson at zohosolutions.com
+2026-06-06 23:46:04,090 [INFO] [OutreachPipeline.Eazyreach] Generating mock email (MOCK_MODE = True)
+2026-06-06 23:46:04,090 [INFO] [OutreachPipeline.Eazyreach] Mock email generated: {'email': 'emily.wilson@zohosolutions.com', 'status': 'verified', 'score': 95}
+2026-06-06 23:46:04,090 [INFO] [OutreachPipeline.Eazyreach] Finding verified email for: Karen Miller at zohosolutions.com
+2026-06-06 23:46:04,090 [INFO] [OutreachPipeline.Eazyreach] Generating mock email (MOCK_MODE = True)
+2026-06-06 23:46:04,090 [INFO] [OutreachPipeline.Eazyreach] Mock email generated: {'email': 'karen.miller@zohosolutions.com', 'status': 'verified', 'score': 95}
+2026-06-06 23:46:09,254 [INFO] [OutreachPipeline.Brevo] Attempting to send email to: Linda Garcia <linda.garcia@zoho-comp.com>
+2026-06-06 23:46:09,255 [INFO] [OutreachPipeline.Brevo] Simulating email transmission (MOCK_MODE = True)
+2026-06-06 23:46:09,255 [INFO] [OutreachPipeline.Brevo] Simulated email printed successfully to console.
+2026-06-06 23:46:09,256 [INFO] [OutreachPipeline.Brevo] Attempting to send email to: Robert Taylor <robert.taylor@global-zoho.com>
+2026-06-06 23:46:09,256 [INFO] [OutreachPipeline.Brevo] Simulating email transmission (MOCK_MODE = True)
+2026-06-06 23:46:09,256 [INFO] [OutreachPipeline.Brevo] Simulated email printed successfully to console.
+2026-06-06 23:46:09,256 [INFO] [OutreachPipeline.Brevo] Attempting to send email to: Sarah Garcia <sarah.garcia@global-zoho.com>
+2026-06-06 23:46:09,256 [INFO] [OutreachPipeline.Brevo] Simulating email transmission (MOCK_MODE = True)
+2026-06-06 23:46:09,256 [INFO] [OutreachPipeline.Brevo] Simulated email printed successfully to console.
+2026-06-06 23:46:09,257 [INFO] [OutreachPipeline.Brevo] Attempting to send email to: Emily Wilson <emily.wilson@zohosolutions.com>
+2026-06-06 23:46:09,257 [INFO] [OutreachPipeline.Brevo] Simulating email transmission (MOCK_MODE = True)
+2026-06-06 23:46:09,257 [INFO] [OutreachPipeline.Brevo] Simulated email printed successfully to console.
+2026-06-06 23:46:09,257 [INFO] [OutreachPipeline.Brevo] Attempting to send email to: Karen Miller <karen.miller@zohosolutions.com>
+2026-06-06 23:46:09,257 [INFO] [OutreachPipeline.Brevo] Simulating email transmission (MOCK_MODE = True)
+2026-06-06 23:46:09,257 [INFO] [OutreachPipeline.Brevo] Simulated email printed successfully to console.
+2026-06-06 23:46:09,258 [INFO] [OutreachPipeline.Main] Pipeline execution finished. Sent 5/5 emails.
+2026-06-06 23:47:36,281 [INFO] [OutreachPipeline] Configuration loaded. MOCK_MODE=True
+2026-06-06 23:47:36,281 [INFO] [OutreachPipeline] Application is running in MOCK (simulation) mode.
+2026-06-06 23:47:44,602 [INFO] [OutreachPipeline.Main] Pipeline started for seed domain: google.com
+2026-06-06 23:47:44,602 [INFO] [OutreachPipeline.Apollo] Finding companies similar to domain: google.com
+2026-06-06 23:47:44,602 [INFO] [OutreachPipeline.Apollo] Generating mock similar companies (MOCK_MODE = True)
+2026-06-06 23:47:44,602 [INFO] [OutreachPipeline.Apollo] Dynamic mock lookalikes generated: [{'name': 'Google Competitor Ltd', 'domain': 'google-comp.com', 'industry': 'Technology', 'employees': 120}, {'name': 'Google Global', 'domain': 'global-google.com', 'industry': 'Technology', 'employees': 450}, {'name': 'Google Solutions', 'domain': 'googlesolutions.com', 'industry': 'Technology', 'employees': 85}]
+2026-06-06 23:47:44,603 [INFO] [OutreachPipeline.Prospeo] Finding decision-makers for domain: google-comp.com
+2026-06-06 23:47:44,603 [INFO] [OutreachPipeline.Prospeo] Generating mock decision-makers (MOCK_MODE = True)
+2026-06-06 23:47:44,603 [INFO] [OutreachPipeline.Prospeo] Dynamic mock decision-makers generated: [{'first_name': 'Jessica', 'last_name': 'Wilson', 'title': 'Head of Growth', 'company_domain': 'google-comp.com'}, {'first_name': 'Robert', 'last_name': 'Rodriguez', 'title': 'Founder & CEO', 'company_domain': 'google-comp.com'}]
+2026-06-06 23:47:44,604 [INFO] [OutreachPipeline.Eazyreach] Finding verified email for: Jessica Wilson at google-comp.com
+2026-06-06 23:47:44,604 [INFO] [OutreachPipeline.Eazyreach] Generating mock email (MOCK_MODE = True)
+2026-06-06 23:47:44,604 [INFO] [OutreachPipeline.Eazyreach] Mock email generated: {'email': 'jessica.wilson@google-comp.com', 'status': 'verified', 'score': 95}
+2026-06-06 23:47:44,604 [INFO] [OutreachPipeline.Eazyreach] Finding verified email for: Robert Rodriguez at google-comp.com
+2026-06-06 23:47:44,604 [INFO] [OutreachPipeline.Eazyreach] Generating mock email (MOCK_MODE = True)
+2026-06-06 23:47:44,604 [INFO] [OutreachPipeline.Eazyreach] Mock email generated: {'email': 'robert.rodriguez@google-comp.com', 'status': 'verified', 'score': 95}
+2026-06-06 23:47:44,604 [INFO] [OutreachPipeline.Prospeo] Finding decision-makers for domain: global-google.com
+2026-06-06 23:47:44,604 [INFO] [OutreachPipeline.Prospeo] Generating mock decision-makers (MOCK_MODE = True)
+2026-06-06 23:47:44,604 [INFO] [OutreachPipeline.Prospeo] Dynamic mock decision-makers generated: [{'first_name': 'Jessica', 'last_name': 'Taylor', 'title': 'Founder & CEO', 'company_domain': 'global-google.com'}]
+2026-06-06 23:47:44,605 [INFO] [OutreachPipeline.Eazyreach] Finding verified email for: Jessica Taylor at global-google.com
+2026-06-06 23:47:44,605 [INFO] [OutreachPipeline.Eazyreach] Generating mock email (MOCK_MODE = True)
+2026-06-06 23:47:44,605 [INFO] [OutreachPipeline.Eazyreach] Mock email generated: {'email': 'jessica.taylor@global-google.com', 'status': 'verified', 'score': 95}
+2026-06-06 23:47:44,605 [INFO] [OutreachPipeline.Prospeo] Finding decision-makers for domain: googlesolutions.com
+2026-06-06 23:47:44,605 [INFO] [OutreachPipeline.Prospeo] Generating mock decision-makers (MOCK_MODE = True)
+2026-06-06 23:47:44,605 [INFO] [OutreachPipeline.Prospeo] Dynamic mock decision-makers generated: [{'first_name': 'David', 'last_name': 'Wilson', 'title': 'Head of Growth', 'company_domain': 'googlesolutions.com'}]
+2026-06-06 23:47:44,605 [INFO] [OutreachPipeline.Eazyreach] Finding verified email for: David Wilson at googlesolutions.com
+2026-06-06 23:47:44,605 [INFO] [OutreachPipeline.Eazyreach] Generating mock email (MOCK_MODE = True)
+2026-06-06 23:47:44,605 [INFO] [OutreachPipeline.Eazyreach] Mock email generated: {'email': 'david.wilson@googlesolutions.com', 'status': 'verified', 'score': 95}
+2026-06-06 23:47:51,938 [INFO] [OutreachPipeline.Brevo] Attempting to send email to: David Wilson <david.wilson@googlesolutions.com>
+2026-06-06 23:47:51,938 [INFO] [OutreachPipeline.Brevo] Simulating email transmission (MOCK_MODE = True)
+2026-06-06 23:47:51,938 [INFO] [OutreachPipeline.Brevo] Simulated email printed successfully to console.
+2026-06-06 23:47:51,939 [INFO] [OutreachPipeline.Main] Pipeline execution finished. Sent 1/1 emails.
+2026-06-07 13:27:50,067 [INFO] [OutreachPipeline] Configuration loaded. MOCK_MODE=True
+2026-06-07 13:27:50,067 [INFO] [OutreachPipeline] Application is running in MOCK (simulation) mode.
+2026-06-07 13:27:56,247 [INFO] [OutreachPipeline.Main] Pipeline started for seed domain: zoho.com
+2026-06-07 13:27:56,248 [INFO] [OutreachPipeline.Apollo] Finding companies similar to domain: zoho.com
+2026-06-07 13:27:56,248 [INFO] [OutreachPipeline.Apollo] Generating mock similar companies (MOCK_MODE = True)
+2026-06-07 13:27:56,248 [INFO] [OutreachPipeline.Apollo] Dynamic mock lookalikes generated: [{'name': 'Zoho Competitor Ltd', 'domain': 'zoho-comp.com', 'industry': 'Technology', 'employees': 120}, {'name': 'Zoho Global', 'domain': 'global-zoho.com', 'industry': 'Technology', 'employees': 450}, {'name': 'Zoho Solutions', 'domain': 'zohosolutions.com', 'industry': 'Technology', 'employees': 85}]
+2026-06-07 13:27:56,248 [INFO] [OutreachPipeline.Prospeo] Finding decision-makers for domain: zoho-comp.com
+2026-06-07 13:27:56,249 [INFO] [OutreachPipeline.Prospeo] Generating mock decision-makers (MOCK_MODE = True)
+2026-06-07 13:27:56,249 [INFO] [OutreachPipeline.Prospeo] Dynamic mock decision-makers generated: [{'first_name': 'Sarah', 'last_name': 'Taylor', 'title': 'VP of Business Development', 'company_domain': 'zoho-comp.com'}, {'first_name': 'David', 'last_name': 'Jackson', 'title': 'Head of Growth', 'company_domain': 'zoho-comp.com'}]
+2026-06-07 13:27:56,249 [INFO] [OutreachPipeline.Eazyreach] Finding verified email for: Sarah Taylor at zoho-comp.com
+2026-06-07 13:27:56,249 [INFO] [OutreachPipeline.Eazyreach] Generating mock email (MOCK_MODE = True)
+2026-06-07 13:27:56,249 [INFO] [OutreachPipeline.Eazyreach] Mock email generated: {'email': 'sarah.taylor@zoho-comp.com', 'status': 'verified', 'score': 95}
+2026-06-07 13:27:56,249 [INFO] [OutreachPipeline.Eazyreach] Finding verified email for: David Jackson at zoho-comp.com
+2026-06-07 13:27:56,249 [INFO] [OutreachPipeline.Eazyreach] Generating mock email (MOCK_MODE = True)
+2026-06-07 13:27:56,249 [INFO] [OutreachPipeline.Eazyreach] Mock email generated: {'email': 'david.jackson@zoho-comp.com', 'status': 'verified', 'score': 95}
+2026-06-07 13:27:56,249 [INFO] [OutreachPipeline.Prospeo] Finding decision-makers for domain: global-zoho.com
+2026-06-07 13:27:56,250 [INFO] [OutreachPipeline.Prospeo] Generating mock decision-makers (MOCK_MODE = True)
+2026-06-07 13:27:56,250 [INFO] [OutreachPipeline.Prospeo] Dynamic mock decision-makers generated: [{'first_name': 'Emily', 'last_name': 'Anderson', 'title': 'CTO', 'company_domain': 'global-zoho.com'}]
+2026-06-07 13:27:56,250 [INFO] [OutreachPipeline.Eazyreach] Finding verified email for: Emily Anderson at global-zoho.com
+2026-06-07 13:27:56,250 [INFO] [OutreachPipeline.Eazyreach] Generating mock email (MOCK_MODE = True)
+2026-06-07 13:27:56,250 [INFO] [OutreachPipeline.Eazyreach] Mock email generated: {'email': 'emily.anderson@global-zoho.com', 'status': 'verified', 'score': 95}
+2026-06-07 13:27:56,250 [INFO] [OutreachPipeline.Prospeo] Finding decision-makers for domain: zohosolutions.com
+2026-06-07 13:27:56,250 [INFO] [OutreachPipeline.Prospeo] Generating mock decision-makers (MOCK_MODE = True)
+2026-06-07 13:27:56,250 [INFO] [OutreachPipeline.Prospeo] Dynamic mock decision-makers generated: [{'first_name': 'David', 'last_name': 'Anderson', 'title': 'Head of Growth', 'company_domain': 'zohosolutions.com'}]
+2026-06-07 13:27:56,250 [INFO] [OutreachPipeline.Eazyreach] Finding verified email for: David Anderson at zohosolutions.com
+2026-06-07 13:27:56,250 [INFO] [OutreachPipeline.Eazyreach] Generating mock email (MOCK_MODE = True)
+2026-06-07 13:27:56,251 [INFO] [OutreachPipeline.Eazyreach] Mock email generated: {'email': 'david.anderson@zohosolutions.com', 'status': 'verified', 'score': 95}
+2026-06-07 13:28:00,765 [INFO] [OutreachPipeline.Brevo] Attempting to send email to: Sarah Taylor <sarah.taylor@zoho-comp.com>
+2026-06-07 13:28:00,765 [INFO] [OutreachPipeline.Brevo] Simulating email transmission (MOCK_MODE = True)
+2026-06-07 13:28:00,766 [INFO] [OutreachPipeline.Brevo] Simulated email printed successfully to console.
+2026-06-07 13:28:00,766 [INFO] [OutreachPipeline.Brevo] Attempting to send email to: David Jackson <david.jackson@zoho-comp.com>
+2026-06-07 13:28:00,766 [INFO] [OutreachPipeline.Brevo] Simulating email transmission (MOCK_MODE = True)
+2026-06-07 13:28:00,766 [INFO] [OutreachPipeline.Brevo] Simulated email printed successfully to console.
+2026-06-07 13:28:00,767 [INFO] [OutreachPipeline.Brevo] Attempting to send email to: Emily Anderson <emily.anderson@global-zoho.com>
+2026-06-07 13:28:00,767 [INFO] [OutreachPipeline.Brevo] Simulating email transmission (MOCK_MODE = True)
+2026-06-07 13:28:00,767 [INFO] [OutreachPipeline.Brevo] Simulated email printed successfully to console.
+2026-06-07 13:28:00,767 [INFO] [OutreachPipeline.Brevo] Attempting to send email to: David Anderson <david.anderson@zohosolutions.com>
+2026-06-07 13:28:00,767 [INFO] [OutreachPipeline.Brevo] Simulating email transmission (MOCK_MODE = True)
+2026-06-07 13:28:00,767 [INFO] [OutreachPipeline.Brevo] Simulated email printed successfully to console.
+2026-06-07 13:28:00,768 [INFO] [OutreachPipeline.Main] Pipeline execution finished. Sent 4/4 emails.
+2026-06-07 22:59:05,348 [INFO] [OutreachPipeline] Configuration loaded. MOCK_MODE=True
+2026-06-07 22:59:05,359 [INFO] [OutreachPipeline] Application is running in MOCK (simulation) mode.
+2026-06-07 22:59:21,831 [INFO] [OutreachPipeline] Configuration loaded. MOCK_MODE=True
+2026-06-07 22:59:21,831 [INFO] [OutreachPipeline] Application is running in MOCK (simulation) mode.
+2026-06-07 22:59:21,831 [INFO] [OutreachPipeline.Prospeo] Finding decision-makers for domain: stripe.com
+2026-06-07 22:59:21,831 [INFO] [OutreachPipeline.Prospeo] Generating mock decision-makers (MOCK_MODE = True)
+2026-06-07 22:59:21,831 [INFO] [OutreachPipeline.Prospeo] Dynamic mock decision-makers generated: [{'name': 'John Thomas', 'title': 'CTO', 'linkedin': 'https://linkedin.com/in/john-thomas', 'email': 'john.thomas@stripe.com'}]
+2026-06-07 22:59:33,875 [INFO] [OutreachPipeline] Configuration loaded. MOCK_MODE=True
+2026-06-07 22:59:33,875 [INFO] [OutreachPipeline] Application is running in MOCK (simulation) mode.
+2026-06-07 22:59:33,876 [INFO] [OutreachPipeline.Eazyreach] Finding verified email for: John Doe at test.com
+2026-06-07 22:59:33,876 [INFO] [OutreachPipeline.Eazyreach] Generating mock email (MOCK_MODE = True)
+2026-06-07 22:59:33,876 [INFO] [OutreachPipeline.Eazyreach] Mock email generated: {'email': 'john.doe@test.com', 'status': 'verified', 'score': 95}
+2026-06-07 23:01:24,426 [INFO] [OutreachPipeline] Configuration loaded. MOCK_MODE=True
+2026-06-07 23:01:24,426 [INFO] [OutreachPipeline] Application is running in MOCK (simulation) mode.
+2026-06-07 23:01:37,819 [INFO] [OutreachPipeline.Main] Pipeline started for seed domain: deloitte.com
+2026-06-07 23:01:37,819 [INFO] [OutreachPipeline.Apollo] Finding companies similar to domain: deloitte.com
+2026-06-07 23:01:37,819 [INFO] [OutreachPipeline.Apollo] Generating mock similar companies (MOCK_MODE = True)
+2026-06-07 23:01:37,819 [INFO] [OutreachPipeline.Apollo] Dynamic mock lookalikes generated: [{'name': 'Deloitte Competitor Ltd', 'domain': 'deloitte-comp.com', 'industry': 'Technology', 'employees': 120}, {'name': 'Deloitte Global', 'domain': 'global-deloitte.com', 'industry': 'Technology', 'employees': 450}, {'name': 'Deloitte Solutions', 'domain': 'deloittesolutions.com', 'industry': 'Technology', 'employees': 85}]
+2026-06-07 23:01:37,820 [INFO] [OutreachPipeline.Prospeo] Finding decision-makers for domain: deloitte-comp.com
+2026-06-07 23:01:37,820 [INFO] [OutreachPipeline.Prospeo] Generating mock decision-makers (MOCK_MODE = True)
+2026-06-07 23:01:37,820 [INFO] [OutreachPipeline.Prospeo] Dynamic mock decision-makers generated: [{'name': 'David Miller', 'title': 'VP of Sales', 'linkedin': 'https://linkedin.com/in/david-miller', 'email': 'david.miller@deloitte-comp.com'}, {'name': 'Robert Anderson', 'title': 'Head of Growth', 'linkedin': 'https://linkedin.com/in/robert-anderson', 'email': 'robert.anderson@deloitte-comp.com'}]
+2026-06-07 23:01:37,820 [INFO] [OutreachPipeline.Prospeo] Finding decision-makers for domain: global-deloitte.com
+2026-06-07 23:01:37,820 [INFO] [OutreachPipeline.Prospeo] Generating mock decision-makers (MOCK_MODE = True)
+2026-06-07 23:01:37,820 [INFO] [OutreachPipeline.Prospeo] Dynamic mock decision-makers generated: [{'name': 'Jessica Garcia', 'title': 'Head of Growth', 'linkedin': 'https://linkedin.com/in/jessica-garcia', 'email': 'jessica.garcia@global-deloitte.com'}, {'name': 'Robert Miller', 'title': 'VP of Business Development', 'linkedin': 'https://linkedin.com/in/robert-miller', 'email': 'robert.miller@global-deloitte.com'}]
+2026-06-07 23:01:37,821 [INFO] [OutreachPipeline.Prospeo] Finding decision-makers for domain: deloittesolutions.com
+2026-06-07 23:01:37,821 [INFO] [OutreachPipeline.Prospeo] Generating mock decision-makers (MOCK_MODE = True)
+2026-06-07 23:01:37,821 [INFO] [OutreachPipeline.Prospeo] Dynamic mock decision-makers generated: [{'name': 'John Moore', 'title': 'CTO', 'linkedin': 'https://linkedin.com/in/john-moore', 'email': 'john.moore@deloittesolutions.com'}]
+2026-06-07 23:01:50,873 [INFO] [OutreachPipeline.Brevo] Attempting to send email to: David Miller <david.miller@deloitte-comp.com>
+2026-06-07 23:01:50,873 [INFO] [OutreachPipeline.Brevo] Simulating email transmission (MOCK_MODE = True)
+2026-06-07 23:01:50,874 [INFO] [OutreachPipeline.Brevo] Simulated email printed successfully to console.
+2026-06-07 23:01:50,874 [INFO] [OutreachPipeline.Brevo] Attempting to send email to: Robert Anderson <robert.anderson@deloitte-comp.com>
+2026-06-07 23:01:50,874 [INFO] [OutreachPipeline.Brevo] Simulating email transmission (MOCK_MODE = True)
+2026-06-07 23:01:50,875 [INFO] [OutreachPipeline.Brevo] Simulated email printed successfully to console.
+2026-06-07 23:01:50,875 [INFO] [OutreachPipeline.Brevo] Attempting to send email to: Jessica Garcia <jessica.garcia@global-deloitte.com>
+2026-06-07 23:01:50,875 [INFO] [OutreachPipeline.Brevo] Simulating email transmission (MOCK_MODE = True)
+2026-06-07 23:01:50,875 [INFO] [OutreachPipeline.Brevo] Simulated email printed successfully to console.
+2026-06-07 23:01:50,876 [INFO] [OutreachPipeline.Brevo] Attempting to send email to: Robert Miller <robert.miller@global-deloitte.com>
+2026-06-07 23:01:50,876 [INFO] [OutreachPipeline.Brevo] Simulating email transmission (MOCK_MODE = True)
+2026-06-07 23:01:50,876 [INFO] [OutreachPipeline.Brevo] Simulated email printed successfully to console.
+2026-06-07 23:01:50,876 [INFO] [OutreachPipeline.Brevo] Attempting to send email to: John Moore <john.moore@deloittesolutions.com>
+2026-06-07 23:01:50,876 [INFO] [OutreachPipeline.Brevo] Simulating email transmission (MOCK_MODE = True)
+2026-06-07 23:01:50,876 [INFO] [OutreachPipeline.Brevo] Simulated email printed successfully to console.
+2026-06-07 23:01:50,877 [INFO] [OutreachPipeline.Main] Pipeline execution finished. Sent 5/5 emails.
